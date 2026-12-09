@@ -186,8 +186,8 @@ directly by stripping types, so only the browser code in `client/` is compiled
 (`npm run build`).
 
 ```sh
-npm run lint            # ESLint (npm run lint:fix to fix)
-npm run format:check    # Prettier (npm run format to fix)
+npm run lint            # Oxlint (npm run lint:fix to fix)
+npm run format:check    # Oxfmt (npm run format to fix)
 npm run typecheck       # tsc, for Node and browser code
 npm test                # node --test on every *.test.ts
 ```

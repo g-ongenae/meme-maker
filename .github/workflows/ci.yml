@@ -22,7 +22,7 @@ jobs:
         include:
           - name: Lint
             run: npm run lint
-          - name: Prettier
+          - name: Oxfmt
             run: npm run format:check
           - name: Typecheck
             run: npm run typecheck
