@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "suppressions": {
+    "client/background.ts": {
+      "exports": {
+        "centre": {},
+        "random": {}
+      },
+      "types": {
+        "Gradient": {},
+        "Pattern": {},
+        "Split": {}
+      }
+    },
+    "client/diagrams.ts": {
+      "exports": {
+        "editorState": {},
+        "pako": {}
+      }
+    },
+    "client/meme.ts": {
+      "types": {
+        "Align": {},
+        "Font": {},
+        "Pad": {},
+        "VAlign": {}
+      }
+    },
+    "client/shortcuts.ts": {
+      "types": {
+        "Shortcut": {}
+      }
+    },
+    "scripts/cutout.ts": {
+      "exports": {
+        "DEFAULTS": {}
+      }
+    },
+    "scripts/features.ts": {
+      "exports": {
+        "MIN_CROP_AREA": {},
+        "MIN_VARIANT_CORRELATION": {},
+        "VARIANT_THRESHOLD": {},
+        "WORK": {},
+        "correlation": {},
+        "integral": {}
+      },
+      "types": {
+        "Integral": {}
+      }
+    },
+    "server/app.ts": {
+      "exports": {
+        "loadSharp": {}
+      }
+    }
+  }
+}
